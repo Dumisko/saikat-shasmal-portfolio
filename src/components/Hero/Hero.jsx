@@ -8,7 +8,7 @@ function Hero() {
       <div className={styles.content}>
         <p className={styles.eyebrow}>
           <span className={styles.statusDot} />
-          Full-stack developer
+          MERN-stack developer
         </p>
         <h1 className={styles.title}>
           Hi, I’m Saikat.
