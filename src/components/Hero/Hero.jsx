@@ -1,26 +1,45 @@
-import React from 'react'
 import { getimageUrl } from '../../utils'
 import styles from './Hero.module.css'
 
 
 function Hero() {
   return (
-    <section className={styles.container}>
+    <section className={styles.container} id="home">
       <div className={styles.content}>
-        <h1 className={styles.title}>Hi, I'am Saikat</h1>
-        <p className={styles.description}> I am a full stack developer with 6 months of experience using react and node js reach out if you want to learn more.</p>
-       
+        <p className={styles.eyebrow}>
+          <span className={styles.statusDot} />
+          Full-stack developer
+        </p>
+        <h1 className={styles.title}>
+          Hi, I’m Saikat.
+          <span> I build for the web.</span>
+        </h1>
+        <p className={styles.description}>
+          I create clean, thoughtful digital experiences with React and Node.js.
+          Take a look around, explore what I’ve built, or get in touch.
+        </p>
         <div className={styles.contactBtndiv}>
-        <a className={styles.contactBtn} href="mailto:s.shasmal1980@gamil.com">contact me</a>
-          {/* add resume link */}
-        <a className={styles.contactBtn} href="https://drive.google.com/file/d/1y--suDY-lgEvtxXmF-P6QXHnY-CLAmGh/view?usp=sharing">resume</a>
+          <a className={styles.contactBtn} href="mailto:s.shasmal1980@gmail.com">
+            Let’s talk <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            className={styles.secondaryBtn}
+            href="https://drive.google.com/file/d/1y--suDY-lgEvtxXmF-P6QXHnY-CLAmGh/view?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View résumé <span aria-hidden="true">↗</span>
+          </a>
         </div>
-
       </div>
-      <img className={styles.heroImg} src={getimageUrl("hero/hero2.png")} alt="Hero image of me"  />
-
-      <div className={styles.topBlur}/>
-      <div className={styles.bottomBlur} />
+      <div className={styles.portraitWrap}>
+        <img className={styles.heroImg} src={getimageUrl("about/saikat.png")} alt="Saikat Shasmal" />
+        <div className={styles.portraitNote}>
+          <span className={styles.noteMark} aria-hidden="true">✳</span>
+          <span>Curious by nature.<br />Builder by choice.</span>
+        </div>
+        <span className={styles.portraitIndex} aria-hidden="true">01 / 04</span>
+      </div>
     </section>
   )
 }

@@ -1,5 +1,23 @@
 [
     {
+      "role": "Software Quality Assurance & Tester",
+      "organisation": "WTW",
+      "type": "work",
+      "location": "India",
+      "startDate": "June, 2026",
+      "endDate": "Present",
+      "experiences": [
+        "Participate in Agile ceremonies, including sprint planning meetings and daily stand-ups, to understand sprint goals and testing priorities.",
+        "Collaborate with Business Analysts and Developers to understand business requirements, clarify functional specifications, and resolve project-related queries.",
+        "Perform manual functional testing and design test scenarios and test cases to validate application functionality against business requirements.",
+        "Identified and reported 70+ defects before production deployment within the first five months, helping prevent potential production issues.",
+        "Perform API testing using Postman to validate API responses, HTTP status codes, request parameters, and expected application behavior.",
+        "Work on UI automation testing using Playwright to automate application workflows and validate critical functionalities.",
+        "Collaborate with developers to investigate defects, verify fixes, and ensure quality delivery throughout the Software Development Life Cycle (SDLC)."
+      ],
+      "imageSrc": "history/wtw.png"
+    },
+    {
       "role": "B.tech CSE",
       "organisation": "Jalpaiguri Government Engineering College",
       "startDate": "Sept, 2022",

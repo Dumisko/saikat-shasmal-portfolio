@@ -1,47 +1,41 @@
 @import "../../vars.css";
 
 .container {
-  margin-top: 76px;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 76px 0 86px;
+  border-top: 1px solid var(--color-border);
   color: var(--color-text);
-  margin-left: 10%;
-  margin-right: 10%;
 }
 
 .title {
-  font-size: 35px;
-  font-weight: 700;
-  letter-spacing: 1.75px;
-  text-transform: uppercase;
+  color: var(--color-dark);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
 }
 
 .projects {
-  margin-top: 37px;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  width: 100%;
-} 
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
 
-/* Responsive styling */
-@media (min-width: 600px) {
+@media (max-width: 900px) {
   .projects {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 15px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 600px) {
-  .title {
-    font-size: 24px;
+@media (max-width: 640px) {
+  .container {
+    width: min(100% - 40px, 1120px);
+    padding: 62px 0;
   }
 
-  .container {
-    margin-left: 2%;
-    margin-right: 2%;
+  .projects {
+    grid-template-columns: 1fr;
   }
 }
 

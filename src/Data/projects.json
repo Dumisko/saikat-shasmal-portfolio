@@ -1,7 +1,7 @@
 [  {
       "title": "Weather application",
       "imageSrc": "projects/project.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
+      "description": "A weather app that brings forecast information into a clean, easy-to-scan interface.",
       "skills": ["HTML", "CSS", "Javascript","ReactJs"],
       "demo": "https://weather-forecasting-application-snowy.vercel.app/",
       "source": "https://github.com/Dumisko/weather-forecasting-application"
@@ -9,7 +9,7 @@
     {
       "title": "Todo Application",
       "imageSrc": "projects/project.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
+      "description": "A lightweight task manager for keeping everyday to-dos organised.",
       "skills": ["HTML", "CSS", "Javascript","ReactJs"],
       "demo": "https://committodo.netlify.app/",
       "source": "https://github.com/Dumisko/Todo-application"
@@ -17,7 +17,7 @@
     {
       "title": "Tic-Tac-Toe game",
       "imageSrc": "projects/tictactoe.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
+      "description": "A classic browser-based Tic-Tac-Toe game built with vanilla JavaScript.",
       "skills": ["HTML", "CSS", "Javascript"],
       "demo": "https://dumisko.github.io/TicTacToeGameBysaikat/",
       "source": "https://github.com/Dumisko/TicTacToeGameBysaikat"
@@ -25,15 +25,15 @@
     {
       "title": "Scientific Calculator",
       "imageSrc": "projects/project.png",
-      "description": "This is a project made to calculate for general and educational purposes.",
+      "description": "A browser calculator for quick everyday and scientific calculations.",
       "skills": ["HTML", "CSS", "Javascript"],
       "demo": "https://dumisko.github.io/Basic-Calculator/",
       "source": "https://github.com/Dumisko/Basic-Calculator"
     },
     {
-      "title": "2028 Game",
+      "title": "2048 Puzzle",
       "imageSrc": "projects/20482.png",
-      "description": "This is a project made to learn the latest languages by building an app.",
+      "description": "A familiar number-merging puzzle recreated as a playable browser game.",
       "skills": ["HTML", "CSS", "Javascript"],
       "demo": "https://dumisko.github.io/2048-game/",
       "source": "https://github.com/Dumisko/2048-game"

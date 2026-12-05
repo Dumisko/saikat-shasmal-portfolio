@@ -1,4 +1,4 @@
-import React,{ useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import projects from "../../Data/projects.json";
 import ProjectCard from "./ProjectCard";
 import styles from "./Projects.module.css"
@@ -21,15 +21,13 @@ function Projects() {
     );
 
     // Start observing the component
-    if (containerRef.current) {
-      observer.observe(containerRef.current);
-    }
+    const container = containerRef.current;
+    if (!container) return undefined;
+    observer.observe(container);
 
     // Cleanup observer on unmount
     return () => {
-      if (containerRef.current) {
-        observer.unobserve(containerRef.current);
-      }
+      observer.unobserve(container);
     };
   }, []);
 

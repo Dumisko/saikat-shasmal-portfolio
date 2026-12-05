@@ -1,85 +1,96 @@
 @import "../../vars.css";
 
 .container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 28px;
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 48px 0 26px;
+  border-top: 1px solid var(--color-border);
   color: var(--color-text);
-  margin-top: 120px;
-  background-color: var(--color-secondary);
-  display: flex;
-  flex-direction: row;
-  justify-content: space-evenly;
-  width: 100vw;
-  padding: 58px 10%;
-  gap: 10px;
 }
 
 .text h2 {
-  font-size: 80px;
-  font-weight: 700;
-  letter-spacing: 4px;
+  color: var(--color-dark);
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: -0.05em;
 }
 
 .text p {
-  font-size: 40px;
-  font-weight: 400;
-  letter-spacing: 2px;
+  margin-top: 6px;
+  color: var(--color-muted);
+  font-size: 14px;
 }
 
 .links {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  flex-direction: row;
+  align-items: center;
   list-style: none;
-  gap: 26px;
+  gap: 10px;
 }
 
 .link {
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  transition: background-color 160ms ease, border-color 160ms ease;
 }
-.linka:hover{
-  color: rgb(92, 234, 67);
-} 
 
 .link a {
   color: var(--color-text);
   text-decoration: none;
-  font-size: 30px;
-  font-weight: 400;
-  letter-spacing: 1.5px;
-}
-.endline{
-    display: flex;
-  align-items: center;
-  flex-direction: row;
-  
+  font-size: 12px;
+  font-weight: 500;
 }
 
+.link:hover {
+  border-color: #d2e0c7;
+  background: #fff;
+}
 
+.link img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
 
+.end {
+  grid-column: 1 / -1;
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+}
 
+.endline {
+  grid-column: 1 / -1;
+  color: var(--color-muted);
+  font-size: 11px;
+}
 
-@media screen and (max-width: 830px) {
+@media (max-width: 640px) {
   .container {
-    flex-direction: column;
-    gap: 23px;
+    width: min(100% - 40px, 1120px);
+    grid-template-columns: 1fr;
+    gap: 22px;
   }
 
   .text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    text-align: center;
   }
 
-   .links {
-    align-items: center;
+  .text h2 {
+    font-size: 34px;
   }
 
-
-  /* newly add */
-.text h2 {
-  font-size: 60px;
-  font-weight: 700;
-  letter-spacing: 4px;
-}
+  .links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }

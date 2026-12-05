@@ -1,4 +1,3 @@
-import React from 'react'
 import { getimageUrl } from '../../utils'
 import styles from "./Contact.module.css"
 function Contact() {
@@ -24,7 +23,7 @@ function Contact() {
         
       </ul>
       <hr className={styles.end} />
-      <p className={styles.endline}> © 2025 saikatshasmal portfolio. All rights reserved.</p>
+      <p className={styles.endline}>© {new Date().getFullYear()} Saikat Shasmal. All rights reserved.</p>
     </footer>
   )
 }

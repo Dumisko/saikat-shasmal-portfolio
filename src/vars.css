@@ -1,26 +1,10 @@
- :root {
-    
-    --color-text: #fff;
-    --color-primary: #576cbc;
-    --color-secondary: #19376d;
-    --color-dark: #0b2447;
-    --color-bg: #04152d;
-
-    --font-roboto: "Roboto";
-    
-
+:root {
+  --color-text: #1d251f;
+  --color-muted: #68716a;
+  --color-primary: #b6f36a;
+  --color-secondary: #e8eee5;
+  --color-dark: #141a16;
+  --color-bg: #f7f8f4;
+  --color-border: #e2e7df;
+  --font-display: "Outfit", Arial, Helvetica, sans-serif;
 }
- 
-
-/* :root {
-  
-    --color-text: #000000;
-    --color-primary: #b0b0b0;
-    --color-secondary: #dedede;
-    --color-dark: #eeeff0;
-    --color-bg: #ffffff;
-
-    --font-roboto: "Roboto";
-    
-
-} */

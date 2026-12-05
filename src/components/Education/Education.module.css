@@ -1,0 +1,147 @@
+@import "../../vars.css";
+
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 76px 0 86px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.title {
+  color: var(--color-dark);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  gap: 56px;
+  margin-top: 34px;
+}
+
+.skills {
+  width: 42%;
+  align-content: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  display: flex;
+  min-width: 116px;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.skillImageContainer {
+  display: flex;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: var(--color-secondary);
+}
+
+.skillImageContainer img {
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  object-fit: contain;
+}
+
+.skill p {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.historyimagestyle {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.history {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+}
+
+.historyItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.62);
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.historyItem:hover {
+  transform: translateY(-2px);
+  border-color: #cbd9c3;
+}
+
+.historyItemDetails {
+  flex: 1;
+}
+
+.historyItemDetails h3 {
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.historyItemDetails h4,
+.historyItemDetails p {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.historyItemDetails p {
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.historyItemDetails ul {
+  margin-top: 8px;
+  color: #52604f;
+  font-size: 12px;
+  list-style: none;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 40px, 1120px);
+    padding: 62px 0;
+  }
+
+  .content {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .skills {
+    width: 100%;
+  }
+
+  .history {
+    width: 100%;
+  }
+}

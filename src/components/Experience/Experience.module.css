@@ -1,220 +1,171 @@
 @import "../../vars.css";
 
 .container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 76px 0 86px;
+  border-top: 1px solid var(--color-border);
   color: var(--color-text);
-  margin-top: 79px;
-  margin-left: 10%;
-  margin-right: 10%;
 }
 
 .title {
-  color: var(--color-text);
-  font-size: 35px;
-  font-weight: 700;
-  letter-spacing: 1.75px;
-  text-transform: uppercase;
+  color: var(--color-dark);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
 }
 
 .content {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-evenly;
-  margin-top: 14px;
+  margin-top: 30px;
 }
 
-/*
-.skills {
-  width: 45%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 37px;
+.history,
+.responsibilities {
+  list-style: none;
 }
-
-.skill {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 11px;
-}
-
-.skillImageContainer {
-  background-color: var(--color-secondary);
-  border-radius: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 120px;
-  height: 120px;
-}
-
-.skillImageContainer img {
-  width: 75px;
-}
-
-
-
-.skillImageContainer img:hover {
-  transform: scale(1.3);
-}
-
-*/
-
-/* new code start 20/12/24 */
-
-.skills {
-  width: 45%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 37px;
-  animation: fadeIn 0.8s ease-in-out;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.skill {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 11px;
-  animation: slideUp 0.6s ease-in-out;
-}
-
-@keyframes slideUp {
-  from {
-    transform: translateY(20px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-.skillImageContainer {
-  background-color: var(--color-secondary);
-  border-radius: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 120px;
-  height: 120px;
-  transition: transform 0.3s ease, background-color 0.3s ease;
-}
-
-.skillImageContainer:hover {
-  transform: scale(1.1);
-  background-color: var(--color-secondary-dark); /* Optional hover effect */
-}
-
-.skillImageContainer img {
-  width: 75px;
-  transition: transform 0.3s ease;
-}
-
-.skillImageContainer img:hover {
-  transform: scale(1.3);
-}
-
-.skill p {
-  font-size: 25px;
-  font-family: var(--font-roboto);
-  font-weight: 500;
-}
-/* new code end */
-
-.historyimagestyle{
-border-radius: 30px;
-}
-
-.historyimagestyle:hover{
-  transform: scale(1.4);
-  }
-
-
 
 .history {
-  width: 45%;
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 12px;
+}
+
+.experienceList {
+  width: 100%;
 }
 
 .historyItem {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 17px;
-  background: #19376d;
-  background: linear-gradient(90deg, #19376d 0%, rgba(25, 55, 109, 0) 100%);
-  border-radius: 10px;
+  align-items: flex-start;
+  gap: 20px;
   padding: 24px;
-
- /* newly add */
-  background-size: 0 100%;
-  background-repeat: no-repeat;
-  transition: 0.4s;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
-.historyItem:hover{
-   /* newly add */
-  background-size: 100% 100%;
+.workItem {
+  border-color: #d6e3cb;
+  background: linear-gradient(135deg, #fff 0%, #f1f7eb 100%);
+  box-shadow: 0 12px 30px rgba(29, 37, 31, 0.045);
 }
 
-.historyItem img {
-  width: 50px;
+.historyItem:hover {
+  transform: translateY(-2px);
+  border-color: #b7ceaa;
+  box-shadow: 0 16px 36px rgba(29, 37, 31, 0.08);
+}
+
+.historyImage {
+  width: 68px;
+  height: 68px;
+  flex: 0 0 68px;
+  padding: 8px;
+  border: 1px solid #e4e9e1;
+  border-radius: 14px;
+  background: #fff;
+  object-fit: contain;
 }
 
 .historyItemDetails {
-  font-family: var(--font-roboto);
+  flex: 1;
+  min-width: 0;
+}
+
+.historyHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
 }
 
 .historyItemDetails h3 {
-  font-size: 30px;
+  color: var(--color-dark);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.historyItemDetails h4 {
+  margin-top: 3px;
+  color: #53614f;
+  font-size: 14px;
   font-weight: 500;
 }
-.historyItemDetails h4 {
-  font-size: 25px;
-  font-weight: 300;
+
+.metadata {
+  margin-top: 9px;
+  color: var(--color-muted);
+  font-size: 12px;
 }
 
-.historyItemDetails p {
-  font-size: 20px;
-  font-weight: 300;
+.currentBadge {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid #d5e6c6;
+  border-radius: 999px;
+  background: #eaf5df;
+  color: #4a6b32;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
-.historyItemDetails ul {
-  margin-top: 6px;
-  list-style-position: inside;
-  font-size: 20px;
-  list-style-type: disc;
-  margin-left: 17px;
+.responsibilities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 9px;
+  margin-top: 20px;
 }
 
-@media screen and (max-width: 830px) {
-  .content {
+.responsibilities li {
+  position: relative;
+  padding-left: 16px;
+  color: #52604f;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.responsibilities li::before {
+  position: absolute;
+  top: 0.65em;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #86ad5d;
+  content: "";
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 40px, 1120px);
+    padding: 62px 0;
+  }
+
+  .responsibilities {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .historyItem {
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .historyImage {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+    padding: 5px;
+  }
+
+  .historyHeading {
     flex-direction: column;
-    align-items: center;
-    gap: 34px;
-  }
-  
-
-  .skills {
-    width: 100%;
-    flex-direction: row;
-    justify-content: center;
-  }
-
-  .history {
-    width: 100%;
-    gap: 9px;
+    gap: 8px;
   }
 }

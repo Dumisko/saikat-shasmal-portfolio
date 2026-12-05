@@ -1,138 +1,210 @@
 @import "../../vars.css";
 
 .container {
-  position: relative;
-  display: flex;
+  width: min(1120px, calc(100% - 48px));
+  min-height: 650px;
+  margin: 0 auto;
+  padding: 76px 0 96px;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
   align-items: center;
-  justify-content: space-between;
-  margin-top: 49px;
-  z-index: 1;
-  margin-left: 10%;
-  margin-right: 10%;
+  gap: 48px;
 }
 
 .content {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  color: var(--color-text);
+  position: relative;
   z-index: 1;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 24px;
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8bc34a;
+  box-shadow: 0 0 0 4px rgba(139, 195, 74, 0.15);
 }
 
 .title {
-  font-size: 72px;
-  font-weight: 900;
-  margin-bottom: 33px;
-  font-family: var(--font-roboto);
-  background: linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 1) 70%,
-    rgba(255, 255, 255, 0) 120%
-  );
-  -webkit-text-fill-color: transparent;
-  -webkit-background-clip: text;
+  max-width: 650px;
+  margin-bottom: 24px;
+  color: var(--color-dark);
+  font-size: clamp(52px, 6.7vw, 82px);
+  font-weight: 600;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+}
+
+.title span {
+  color: #788273;
 }
 
 .description {
-  font-size: 30px;
-  font-family: var(--font-roboto);
-  margin-bottom: 52px;
+  max-width: 470px;
+  margin-bottom: 34px;
+  color: var(--color-muted);
+  font-size: 18px;
+  line-height: 1.75;
 }
 
-/* .contactBtn {
-  text-decoration: none;
-  background-color: var(--color-primary);
-  color: var(--color-text);
-  border-radius: 100px;
-  font-size: 30px;
-  font-weight: 600;
-  padding: 17px 26px;
-  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.25);
-} */
-
-/* new code  */
 .contactBtndiv {
   display: flex;
-  gap: 15px; /* Adjust this value for the space between buttons */
-  justify-content: center; /* Align buttons in the center horizontally */
-  align-items: center; /* Ensure buttons are vertically aligned */
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
 
 .contactBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
   text-decoration: none;
   background-color: var(--color-primary);
-  color: var(--color-text);
-  border-radius: 100px;
-  font-size: 30px;
+  color: var(--color-dark);
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  font-size: 15px;
   font-weight: 600;
-  padding: 17px 26px;
-  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.25);
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  padding: 14px 20px;
+  transition: transform 180ms ease, background-color 180ms ease;
 }
 
-/* code end */
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
 
-.contactBtn:hover{
-  background-color: var(--color-text);
-  color: var(--color-primary);
+.contactBtn:hover {
+  transform: translateY(-2px);
+  background-color: #a7e65a;
+}
+
+.secondaryBtn:hover {
+  border-color: #b8c5b2;
+  background-color: #fff;
+}
+
+.portraitWrap {
+  position: relative;
+  width: min(100%, 410px);
+  justify-self: end;
+}
+
+.portraitWrap::before {
+  position: absolute;
+  z-index: 0;
+  inset: 14px -14px -14px 14px;
+  border: 1px solid #dfe8d7;
+  border-radius: 44% 44% 28px 28px;
+  content: "";
 }
 
 .heroImg {
-  width: 50%;
-  z-index: 1;
-
-  animation-name: floating;
-  animation-duration: 3s;
-  animation-iteration-count: infinite;
-  animation-timing-function: ease-in-out;
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 0.82;
+  object-fit: cover;
+  object-position: center 27%;
+  border-radius: 44% 44% 24px 24px;
+  background: #e8eee5;
+  filter: saturate(0.82);
 }
 
-@keyframes floating {
-  0% {
-    transform: translate(0, 0px);
-  }
-  50% {
-    transform: translate(0, 10px);
-  }
-  100% {
-    transform: translate(0, -0px);
-  }
-}
-
-.topBlur {
+.portraitNote {
   position: absolute;
-  width: 50vw;
-  height: 50vw;
-  min-width: 350px;
-  min-width: 350px;
-  top: -128px;
-  left: -10vw;
-  border-radius: 764px;
-  background: rgba(25, 55, 109, 0.7);
-  filter: blur(100px);
-  z-index: 0;
+  right: -34px;
+  bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 19px;
+  border: 1px solid rgba(226, 231, 223, 0.8);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 14px 40px rgba(29, 37, 31, 0.08);
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.5;
 }
 
-.bottomBlur {
+.noteMark {
+  color: #729a3d;
+  font-size: 27px;
+}
+
+.portraitIndex {
   position: absolute;
-  width: 70vw;
-  height: 50vw;
-  min-width: 350px;
-  min-width: 250px;
-  top: 246px;
-  right: -25vw;
-  border-radius: 764px;
-  background: rgba(25, 55, 109, 0.7);
-  filter: blur(100px);
-  z-index: 0;
+  right: 0;
+  bottom: -40px;
+  color: var(--color-muted);
+  font-size: 11px;
+  letter-spacing: 0.14em;
 }
 
-@media screen and (max-width: 830px) {
+@media (max-width: 760px) {
   .container {
-    flex-direction: column-reverse;
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 52px;
+    padding: 64px 0 86px;
   }
 
-  .content {
-    align-items: center;
+  .portraitWrap {
+    width: min(78%, 370px);
+    justify-self: center;
+    margin-right: 10px;
+  }
+
+  .portraitNote {
+    right: -24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 40px, 1120px);
+    padding-top: 48px;
+  }
+
+  .title {
+    font-size: clamp(48px, 14vw, 64px);
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .portraitWrap {
+    width: 82%;
+  }
+
+  .portraitNote {
+    right: -18px;
+    bottom: 24px;
+    padding: 12px 14px;
   }
 }

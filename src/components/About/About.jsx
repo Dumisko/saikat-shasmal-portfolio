@@ -1,11 +1,13 @@
-import React from "react";
 import { getimageUrl } from "../../utils";
 import styles from "./About.module.css"
 
 function About() {
   return (
     <section className={styles.container} id="about">
-      <h2 className={styles.title}>About</h2>
+      <div className={styles.heading}>
+        <p className={styles.eyebrow}>A little about me</p>
+        <h2 className={styles.title}>I like turning ideas into useful things.</h2>
+      </div>
       <div className={styles.content}>
         <img
           src={getimageUrl("about/saikat.png")}
@@ -18,7 +20,7 @@ function About() {
             <img src={getimageUrl("about/cursorIcon.png")} alt="cursor icon" />
             <div className={styles.aboutItemText}>
               <h3>Frontend Developer</h3>
-              <p>I'm a Frontend developer with experience in building and optimized sites.</p>
+              <p>I build responsive, accessible interfaces with a focus on clarity and the details that make a product feel right.</p>
             </div>
           </li>
 
@@ -26,14 +28,14 @@ function About() {
             <img src={getimageUrl("about/serverIcon.png")} alt="cursor icon" />
             <div className={styles.aboutItemText}>
               <h3>Backend Developer</h3>
-              <p>I have experience developing fast and optimized backend systems and api's.</p>
+              <p>I work with Node.js and APIs to connect polished interfaces to reliable, practical backend features.</p>
             </div>
           </li>
           <li className= {styles.aboutItem}>
             <img src={getimageUrl("about/programming.png")} alt="ui icon" />
             <div className={styles.aboutItemText}>
-              <h3>Compititive Programmer</h3>
-              <p>I am a Compititive Programmer with good contest rating. Codechef 2 star (max 1485). </p>
+              <h3>Problem solver</h3>
+              <p>I enjoy breaking complex problems into clear steps and keep sharpening my skills through competitive programming.</p>
             </div>
           </li>
         </ul>

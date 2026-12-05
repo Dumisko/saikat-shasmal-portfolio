@@ -22,5 +22,25 @@
     {
       "title": "MongoDB",
       "imageSrc": "skills/mongodb.png"
+    },
+    {
+      "title": "Playwright",
+      "imageSrc": "skills/playwright.png"
+    },
+    {
+      "title": "SQL",
+      "imageSrc": "skills/sql.png"
+    },
+    {
+      "title": "Selenium",
+      "imageSrc": "skills/selenium.png"
+    },
+    {
+      "title": "JavaScript",
+      "imageSrc": "skills/javascript.png"
+    },
+    {
+      "title": "Postman",
+      "imageSrc": "skills/postman.png"
     }
   ]
